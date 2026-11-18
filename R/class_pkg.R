@@ -229,8 +229,9 @@ get_pkg_data <- function(
       on.exit(.state$raise_derive_errors(FALSE))
     }
 
+    deadline <- derive_deadline()
     x@data[[name]] <- tryCatch(
-      {
+      with_deadline(deadline, {
         info <- pkg_data_info(name)
         required_permissions <- info@permissions
         required_suggests <- info@suggests
@@ -256,8 +257,11 @@ get_pkg_data <- function(
         }
 
         data
-      },
+      }),
       error = function(e, ...) {
+        if (deadline_passed(deadline)) {
+          return(err$timeout(field = name, capture = TRUE))
+        }
         # errors that are already ours (and have no dedicated conversion) are
         # kept as they are, S7 >= 1.0.0 can't `convert()` them to the abstract
         # parent class
