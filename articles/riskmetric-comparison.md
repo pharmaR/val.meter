@@ -109,8 +109,6 @@ pkg("val.meter") # when installed locally
 #>   <promise>
 #> $vignette_count
 #>   <promise>
-#> $cran_reverse_dependencies_count
-#>   <promise>
 #> $r_cmd_check_error_count
 #>   <promise>
 #> $test_line_coverage_fraction
@@ -120,6 +118,8 @@ pkg("val.meter") # when installed locally
 #> $exports_help_coverage
 #>   <promise>
 #> $downloads_total
+#>   <promise>
+#> $cran_reverse_dependencies_count
 #>   <promise>
 #> $help_pages_with_examples_count
 #>   <promise>
@@ -131,6 +131,8 @@ pkg("val.meter") # when installed locally
 #>   <promise>
 #> $has_website
 #>   <promise>
+#> $bioc_reverse_dependencies_count
+#>   <promise>
 #> $covr_coverage (internal)
 #> $r_cmd_check (internal)
 #> $md5 (internal)
@@ -141,9 +143,10 @@ pkg("val.meter") # when installed locally
 #> $archive_md5 (internal)
 #> $documentation_examples (internal)
 #> $web_html (internal)
-#> $cran_reverse_dependencies (internal)
 #> $web_url (internal)
+#> $cran_reverse_dependencies (internal)
 #> $recognized_source_url (internal)
+#> $bioc_reverse_dependencies (internal)
 ```
 
 Here we discover our local installation of `val.meter`, but we would

@@ -185,13 +185,14 @@ names(rpkg)
 #>  [9] "lints"                             "lint_free_fraction"               
 #> [11] "archive_md5"                       "documentation_examples"           
 #> [13] "vignette_count"                    "web_html"                         
-#> [15] "cran_reverse_dependencies_count"   "cran_reverse_dependencies"        
-#> [17] "web_url"                           "r_cmd_check_error_count"          
-#> [19] "test_line_coverage_fraction"       "test_expression_coverage_fraction"
-#> [21] "exports_help_coverage"             "downloads_total"                  
+#> [15] "web_url"                           "r_cmd_check_error_count"          
+#> [17] "test_line_coverage_fraction"       "test_expression_coverage_fraction"
+#> [19] "exports_help_coverage"             "downloads_total"                  
+#> [21] "cran_reverse_dependencies_count"   "cran_reverse_dependencies"        
 #> [23] "help_pages_with_examples_count"    "has_recognized_source"            
-#> [25] "recognized_source_url"             "help_examples_coverage"           
-#> [27] "dependency_count"                  "has_website"
+#> [25] "recognized_source_url"             "bioc_reverse_dependencies"        
+#> [27] "help_examples_coverage"            "dependency_count"                 
+#> [29] "has_website"                       "bioc_reverse_dependencies_count"
 ```
 
 Yep. There they are. All the fields you can just *assume* exist in this
@@ -220,8 +221,6 @@ If we take a peek at our `rpkg` object, we’ll see:
     #>   <promise>
     #> $vignette_count
     #>   <promise>
-    #> $cran_reverse_dependencies_count
-    #>   <promise>
     #> $r_cmd_check_error_count
     #>   <promise>
     #> $test_line_coverage_fraction
@@ -231,6 +230,8 @@ If we take a peek at our `rpkg` object, we’ll see:
     #> $exports_help_coverage
     #>   <promise>
     #> $downloads_total
+    #>   <promise>
+    #> $cran_reverse_dependencies_count
     #>   <promise>
     #> $help_pages_with_examples_count
     #>   <promise>
@@ -242,6 +243,8 @@ If we take a peek at our `rpkg` object, we’ll see:
     #>   <promise>
     #> $has_website
     #>   <promise>
+    #> $bioc_reverse_dependencies_count
+    #>   <promise>
     #> $covr_coverage (internal)
     #> $r_cmd_check (internal)
     #> $md5 (internal)
@@ -252,9 +255,10 @@ If we take a peek at our `rpkg` object, we’ll see:
     #> $archive_md5 (internal)
     #> $documentation_examples (internal)
     #> $web_html (internal)
-    #> $cran_reverse_dependencies (internal)
     #> $web_url (internal)
+    #> $cran_reverse_dependencies (internal)
     #> $recognized_source_url (internal)
+    #> $bioc_reverse_dependencies (internal)
 
 You’ll see that there’s a lot of data missing in there, but that doesn’t
 mean we can’t use it! If we try to use one of these fields we’ll get
@@ -286,8 +290,6 @@ new data.
     #>   <promise>
     #> $vignette_count
     #>   <promise>
-    #> $cran_reverse_dependencies_count
-    #>   <promise>
     #> $r_cmd_check_error_count
     #>   [1] 0
     #> $test_line_coverage_fraction
@@ -297,6 +299,8 @@ new data.
     #> $exports_help_coverage
     #>   <promise>
     #> $downloads_total
+    #>   <promise>
+    #> $cran_reverse_dependencies_count
     #>   <promise>
     #> $help_pages_with_examples_count
     #>   <promise>
@@ -308,6 +312,8 @@ new data.
     #>   <promise>
     #> $has_website
     #>   <promise>
+    #> $bioc_reverse_dependencies_count
+    #>   <promise>
     #> $covr_coverage (internal)
     #> $r_cmd_check (internal)
     #> $md5 (internal)
@@ -318,9 +324,10 @@ new data.
     #> $archive_md5 (internal)
     #> $documentation_examples (internal)
     #> $web_html (internal)
-    #> $cran_reverse_dependencies (internal)
     #> $web_url (internal)
+    #> $cran_reverse_dependencies (internal)
     #> $recognized_source_url (internal)
+    #> $bioc_reverse_dependencies (internal)
 
 After we accessed our data, the package object did the work to compute
 it. In fact, it also computed any necessary dependent data like the

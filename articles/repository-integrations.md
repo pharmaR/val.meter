@@ -42,38 +42,41 @@ metrics(p)
 #> $vignette_count
 #> [1] 3
 #> 
-#> $cran_reverse_dependencies_count
-#> [1] 5
-#> 
 #> $r_cmd_check_error_count
-#> [1] 0
+#> [1] 1
 #> 
 #> $test_line_coverage_fraction
-#> [1] 0.4797369
+#> [1] 0.9370817
 #> 
 #> $test_expression_coverage_fraction
-#> [1] 0.974109
+#> [1] 0.3868454
 #> 
 #> $exports_help_coverage
-#> [1] 0.9272931
+#> [1] 0.9961079
 #> 
 #> $downloads_total
-#> [1] 33287
+#> [1] 4980
+#> 
+#> $cran_reverse_dependencies_count
+#> [1] 3
 #> 
 #> $help_pages_with_examples_count
-#> [1] 26
+#> [1] 38
 #> 
 #> $has_recognized_source
-#> [1] FALSE
+#> [1] TRUE
 #> 
 #> $help_examples_coverage
-#> [1] 0.6084499
+#> [1] 0.8532169
 #> 
 #> $dependency_count
 #> [1] 0
 #> 
 #> $has_website
 #> [1] FALSE
+#> 
+#> $bioc_reverse_dependencies_count
+#> [1] 5
 ```
 
 ``` r
@@ -82,7 +85,7 @@ sapply(
   random_pkgs(n = 3, permissions = TRUE),
   function(pkg) pkg$name
 )
-#> [1] "clearr"        "visworthiness" "winnr"
+#> [1] "daRing"         "stRong"         "gg.fulfillment"
 ```
 
 ## Generating a repostiroy
@@ -102,70 +105,74 @@ ps <- random_pkgs(n = 3, permissions = TRUE)
 # output DCF files
 dcf_str <- to_dcf(ps)
 cat(dcf_str, "\n")
-#> Package: swankygratitude
-#> Version: 2.6.8
+#> Package: uplyr
+#> Version: 3.5.1
 #> Depends: R
-#> Imports: surv.chemistry, luckir
+#> Imports: pRotection
+#> Suggests: rsuperiorAmaze
 #> License: Phony License
-#> MD5sum: 1c4426d56aa4560c5953ce1f726d3f93
-#> Metric/lint_count@R: 11
-#> Metric/has_current_news@R: FALSE
-#> Metric/lint_free_fraction@R: 0.723094996507279
-#> Metric/vignette_count@R: 5
-#> Metric/cran_reverse_dependencies_count@R: 0
-#> Metric/r_cmd_check_error_count@R: 0
-#> Metric/test_line_coverage_fraction@R: 0.962932233897166
-#> Metric/test_expression_coverage_fraction@R: 0.996501739798002
-#> Metric/exports_help_coverage@R: 0.864370910217986
-#> Metric/downloads_total@R: 30
-#> Metric/help_pages_with_examples_count@R: 22
-#> Metric/has_recognized_source@R: TRUE
-#> Metric/help_examples_coverage@R: 0.999826228595339
-#> Metric/dependency_count@R: 3
-#> Metric/has_website@R: FALSE
-#> 
-#> Package: surv.chemistry
-#> Version: 4.2-3
-#> Depends: R
-#> Suggests: luckir
-#> License: Phony License
-#> MD5sum: 3c5526435b40a327e23d1e60b1e26e5c
+#> MD5sum: 47df0742fca9d8b70dfbc514a200415e
 #> Metric/lint_count@R: 8
 #> Metric/has_current_news@R: TRUE
 #> Metric/lint_free_fraction@R: 0.709627812658437
 #> Metric/vignette_count@R: 1
-#> Metric/cran_reverse_dependencies_count@R: 3
 #> Metric/r_cmd_check_error_count@R: 1
-#> Metric/test_line_coverage_fraction@R: 0.964181429713019
-#> Metric/test_expression_coverage_fraction@R: 0.938170142639007
-#> Metric/exports_help_coverage@R: 0.859150018822402
-#> Metric/downloads_total@R: 98696
-#> Metric/help_pages_with_examples_count@R: 14
+#> Metric/test_line_coverage_fraction@R: 0.979834194655802
+#> Metric/test_expression_coverage_fraction@R: 0.915712008308542
+#> Metric/exports_help_coverage@R: 0.848985597491264
+#> Metric/downloads_total@R: 285617
+#> Metric/cran_reverse_dependencies_count@R: 1
+#> Metric/help_pages_with_examples_count@R: 29
 #> Metric/has_recognized_source@R: TRUE
-#> Metric/help_examples_coverage@R: 0.708634963142686
-#> Metric/dependency_count@R: 1
+#> Metric/help_examples_coverage@R: 0.88140973483678
+#> Metric/dependency_count@R: 2
 #> Metric/has_website@R: FALSE
+#> Metric/bioc_reverse_dependencies_count@R: 2
 #> 
-#> Package: luckir
-#> Version: 2.4-2
+#> Package: rsuperiorAmaze
+#> Version: 0.5.1
+#> Depends: R
+#> LinkingTo: pRotection
+#> License: Phony License
+#> MD5sum: 5c6557f2e87b2f2f4dff62a875f544e8
+#> Metric/lint_count@R: 11
+#> Metric/has_current_news@R: TRUE
+#> Metric/lint_free_fraction@R: 0.798795149102807
+#> Metric/vignette_count@R: 6
+#> Metric/r_cmd_check_error_count@R: 0
+#> Metric/test_line_coverage_fraction@R: 0
+#> Metric/test_expression_coverage_fraction@R: 0.977402395122923
+#> Metric/exports_help_coverage@R: 0.877912807604298
+#> Metric/downloads_total@R: 815
+#> Metric/cran_reverse_dependencies_count@R: 4
+#> Metric/help_pages_with_examples_count@R: 7
+#> Metric/has_recognized_source@R: TRUE
+#> Metric/help_examples_coverage@R: 0.832576230634004
+#> Metric/dependency_count@R: 2
+#> Metric/has_website@R: FALSE
+#> Metric/bioc_reverse_dependencies_count@R: 3
+#> 
+#> Package: pRotection
+#> Version: 0.5
 #> Depends: R
 #> License: Phony License
-#> MD5sum: f7bce0a4983bfaee448540e218ef272a
-#> Metric/lint_count@R: 6
-#> Metric/has_current_news@R: TRUE
-#> Metric/lint_free_fraction@R: 0.897098748898134
-#> Metric/vignette_count@R: 2
-#> Metric/cran_reverse_dependencies_count@R: 5
+#> MD5sum: 7797202ffc06d2dac4f94dde5cbc133c
+#> Metric/lint_count@R: 9
+#> Metric/has_current_news@R: FALSE
+#> Metric/lint_free_fraction@R: 0.818922986532561
+#> Metric/vignette_count@R: 6
 #> Metric/r_cmd_check_error_count@R: 0
-#> Metric/test_line_coverage_fraction@R: 0.598266806937962
-#> Metric/test_expression_coverage_fraction@R: 0.844796122679966
-#> Metric/exports_help_coverage@R: 0.903536236984655
-#> Metric/downloads_total@R: 34684
-#> Metric/help_pages_with_examples_count@R: 16
+#> Metric/test_line_coverage_fraction@R: 0.942731773242664
+#> Metric/test_expression_coverage_fraction@R: 0.977703069240528
+#> Metric/exports_help_coverage@R: 0.987630537385121
+#> Metric/downloads_total@R: 5297
+#> Metric/cran_reverse_dependencies_count@R: 2
+#> Metric/help_pages_with_examples_count@R: 29
 #> Metric/has_recognized_source@R: TRUE
-#> Metric/help_examples_coverage@R: 0.838989047333598
+#> Metric/help_examples_coverage@R: 0.907298101810738
 #> Metric/dependency_count@R: 1
 #> Metric/has_website@R: FALSE
+#> Metric/bioc_reverse_dependencies_count@R: 0
 ```
 
 ## Pulling package metadata from a package repository
@@ -231,8 +238,13 @@ df$dependency_percentile <- percentile(df$dependency_count)
 
 # find our packages with the most dependencies
 df$package[df$dependency_percentile > 0.95]
-#> [1] "Reverence"             "vissafety"             "gghealth"             
-#> [4] "complimentaryflourish" "humouR"
+#>  [1] "dexteRous"                 "diff.Affluence"           
+#>  [3] "ggchemistry"               "ShinyPeach"               
+#>  [5] "ivplyr"                    "excitedrobustfaithfulness"
+#>  [7] "bayessupremacy"            "stratimmensetensor"       
+#>  [9] "spaceProsperityR"          "affoRdable"               
+#> [11] "testGaiety"                "smart.distribution"       
+#> [13] "alluRing"
 ```
 
 ``` r
