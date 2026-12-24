@@ -72,6 +72,10 @@ define_options(
     "vector_logic_linter"
   ),
 
+  "Window, in days, counted back from today, within which CRAN releases are
+  counted for `cran_release_count_recent`.",
+  release_window = 365L,
+
   fmt("Recognized source control hosting domains used when inferring whether a
       package has a source code repository on a recognized hosting platform.
       Customize this to add additional git hosting services (e.g., self-hosted

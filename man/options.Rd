@@ -77,6 +77,13 @@ them globally.\item{default: }{\preformatted{c("absolute_path_linter", "all_equa
 \item{envvar: }{R_VAL_METER_LINT_LINTERS (evaluated if possible, raw string otherwise)}
 }}
 
+\item{release_window}{\describe{
+Window, in days, counted back from today, within which CRAN releases are
+counted for \code{cran_release_count_recent}.\item{default: }{\preformatted{365L}}
+\item{option: }{val.meter.release_window}
+\item{envvar: }{R_VAL_METER_RELEASE_WINDOW (evaluated if possible, raw string otherwise)}
+}}
+
 \item{source_control_domains}{\describe{
 Recognized source control hosting domains used when inferring whether a
 package has a source code repository on a recognized hosting platform.

@@ -86,6 +86,7 @@ Collate:
     'data_lints.R'
     'data_r_cmd_check.R'
     'data_recognized_source.R'
+    'data_releases.R'
     'data_reverse_dependencies.R'
     'data_vignettes.R'
     'data_web_html.R'
