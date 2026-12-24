@@ -51,12 +51,9 @@ import(options)
 importFrom(desc,desc)
 importFrom(evaluate,replay)
 importFrom(httr2,
-  req_error,
   req_perform,
   request,
-  resp_body_html,
-  resp_body_json,
-  resp_status
+  resp_body_html
 )
 importFrom(jsonlite,read_json)
 importFrom(stats,
