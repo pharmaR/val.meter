@@ -46,8 +46,14 @@ test_that("convert package_matrix to metric_data_frame handles atomic types", {
     value = TRUE
   )
 
+  # random_repo() returns a local directory; available.packages() needs a URL
+  repo_path <- sub("^file://", "", repo)
+  repo_url <- paste0(
+    if (.Platform$OS.type == "windows") "file:///" else "file://",
+    repo_path
+  )
   db <- available.packages(
-    repos = repo,
+    repos = repo_url,
     fields = metric_fields,
     filters = list()
   )
@@ -56,6 +62,8 @@ test_that("convert package_matrix to metric_data_frame handles atomic types", {
   expect_no_error(
     met <- convert(class_package_matrix(db), class_metric_data_frame)
   )
+
+  expect_gt(nrow(db), 0L)
 
   # logical, double and integer metrics should have been coerced away from
   # their character storage representation
